@@ -1,7 +1,28 @@
 {
-  "revisado": "2026-11-30T12:10:20.090Z",
-  "actualizado": "2026-11-30T12:10:20.090Z",
+  "revisado": "2026-12-01T03:01:54.559Z",
+  "actualizado": "2026-12-01T03:01:54.559Z",
   "noticias": [
+    {
+      "titulo": "Carol Borda ampliará ante la Comisión de Acusaciones la denuncia contra Petro por el “Pacto de Valledupar”",
+      "medio": "larazon.co",
+      "urlMedio": "https://larazon.co",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcnBIZ2ZheDFXc0c1a2hKUGc1Y2wwM280V3I4dGFXeVZ1bzBtUnk0Z2ZMSU0tY1VVM3Z3ZnRPcHVlVEllTXdEekhhWUFHLTkwT0h5YWw1TFR3SXp5WHQzZmp1eE9zVEJMNVZjVlRPVjhBblpRbFBxYTdVNWVtUnBMNjQxNVczU0V5TWR2aGFPRDJWNEZoSjBoaktvQUpTOWJIeUhSZHo4VTZUV1RVQ2s2cUlKcm56bHlEM2tRQVZRa3ZUUQ?oc=5",
+      "fecha": "2026-12-01T01:17:22.000Z",
+      "temas": [
+        "acusacion",
+        "petro"
+      ],
+      "auto": true
+    },
+    {
+      "titulo": "De Valledupar a la Casa de Nariño: así escaló la polémica por la foto de Lafaurie con Cepeda",
+      "medio": "LA RAZÓN.CO",
+      "urlMedio": "https://larazon.co",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdzhxLTdROUJpMWtlRkM4YnBuUWl3U1U5VEJhSjRFRFNBWGxfQnBORmR4MXZJSWFQVVdnajhUbHRpYlRYa0tLN00yMzFTUlBqVVhIOUFRaDdxYTdiTURSa1pkLWpuYXVqbXBFcVBqcVdCMENDdG5sYS05bW9fdzB6eXU0R3pETnRLaV9WZ3N5LS1TOWd4RUR6eWNaV1I2eVQzV1U2RmQ3WGpZQnB0a3hCZg?oc=5",
+      "fecha": "2026-11-27T15:32:19.000Z",
+      "temas": [],
+      "auto": true
+    },
     {
       "titulo": "Opinión Fabio Humar – Los efectos jurídicos del escándalo del Pacto de Valledupar",
       "medio": "Legal 500",
@@ -2800,29 +2821,6 @@
       "fecha": "2026-10-19T16:13:45.000Z",
       "temas": [
         "benedetti"
-      ],
-      "auto": true
-    },
-    {
-      "titulo": "De La Espriella a Benedetti por Pacto de Valledupar: “Cree que porque está callado pasará de agache”",
-      "medio": "Caracol Radio",
-      "urlMedio": "https://caracol.com.co",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTlRJQTFMN0MtbjV6MGpmeU5XWWhFUkZpUE1wWS1TemJCWXVDVlhUNTBGRnlUNFYxRzF4TFhVMFk5YmpNR2xGZVh5NzdyWXR2NFp3ekFjU3EwS1hWbkkySDBCVkZreWtNVnlIRXhiRW1DZDZhWS1XeWNQaGxxakM5bG53eUdVdmtIay1kWkN2enBGZDc1ZWRXVHhMZGtnVDRidXhtd2NVTHZHaGhrbXA1YUF4UDZiQmxVdUJmelowXzFLcVBSOWg0cmV0VEXSAeABQVVfeXFMT2JPVWM4dXIwc1JtbTNyWXFWbkFuU1FuemlLaUFmdTVMVkQzM1MyX0hlWC1vaEZnX1BCRjZOdkt2d3NiRDFEaWRrSmlraWtkaGlLS3pIMW03aDhjWlJCaW1SelBNVUtMZmUxeG9BUGtmcVhMQVdzYnlvOE5jbGxtcFdIUUxZTUduN3Eza2x3ZnBqR2FvbVd1U2Y4dmdNbHJ0amxPQ2ZrdG9nNDA3YUhMQTNra01Md1ZwLW1vRko0SlRMdWpEcnRiQXFiUHBfVnJadGFJZEdaQ01nVk1iRmZmVnA?oc=5",
-      "fecha": "2026-10-19T16:02:48.000Z",
-      "temas": [
-        "benedetti"
-      ],
-      "auto": true
-    },
-    {
-      "titulo": "Abogado de Mancuso habla del 'Pacto de Valledupar': dice que Gobierno Petro exigió a 'exparas' declarar contra Uribe, De La Espriella y Vargas Lleras",
-      "medio": "El Tiempo",
-      "urlMedio": "https://www.eltiempo.com",
-      "enlace": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQaUlCUjd0R1BjSUNsRnhXS3ZBYzRxanF5Z243d3ZyaDk0djNQRUdoRU01YU1wNzRjNmhURjd2Umd5dEx5T3hYM3kzeW15YXpwVkd6R0d0UGUxbF9oR3Ezd1pPRUJMb1NpNWlWZGNVZ0k4c1ZYWWlMelRsbmZPMHVrTzB6ZmJ4UmhXSkM3QktDYlM2bTRqR04xZE1qM2JZa3ptVTdiWnhyak5ZaXFXcmlZaDRiWTNvakJrVC14RXNYR1RGNGwyYUNUQXR1WThsNkhOTjhrOXNIV1VrcFU2dEpMX19vNnRBblpXVkdMeEZuc0pGaGVwQnRELVVwUFpvV0xlbDBwUU5zZngxejZYbkc3TVhRM0R4UXNManhGb1RlSlQ4M0dzVXfSAasCQVVfeXFMUGJlRU10RmU0LUMzRUI1SmUxY3FJMkVPekRITFhqSDJIbDlVMnh3YWJhUThJS0NNYzNOYlRzQ0xzYmFRTUU4V0Z5UG5vVmprc0pGSmR1cFJSQzh6Q3ppTUFLb2x6OGxVZkJFNTFYQ1ZXX05MeXVoVkZ0cThPVnBueWZ3U3QwTmdXYVdjNFpXRkRZb0pJaE1lYVBzT3YzUFVLME9IcUdCRFFkY09LVTZkQWVwS2pXS0d5WVdycExXcG1rT2d3clllRmsxVlQ0d3o3aWszUmJzYW9Sc3UtZ1BNd1VuU09WYS16bW9iZ1JzcnRCbVc4SF90YTNnUDlyUUxRcW1kYi1wTTRIT2cwVUdTbEM0Q2hUX2pERXVzZmdDaTZtNjl2YUg3alczNGs?oc=5",
-      "fecha": "2026-10-19T14:27:13.000Z",
-      "temas": [
-        "petro",
-        "mancuso"
       ],
       "auto": true
     }
