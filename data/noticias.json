@@ -1,7 +1,67 @@
 {
-  "revisado": "2026-12-02T16:42:40.547Z",
-  "actualizado": "2026-12-02T16:42:40.547Z",
+  "revisado": "2026-12-03T18:43:54.548Z",
+  "actualizado": "2026-12-03T18:43:54.548Z",
   "noticias": [
+    {
+      "titulo": "Comisión de Acusación abre investigación contra Petro por Pacto de Valledupar y denuncias de Leyva",
+      "medio": "ELHERALDO.CO",
+      "urlMedio": "https://www.elheraldo.co",
+      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0ZTTjBfWEUzUExlY19uT1dMMlNRdnJKbE56My1jUER1NjNpU1FEUjQ5NldaMi1ST1Z6MVdFR1dXNHNjakpzV1g4MV91cFF5UklIUWxVUFZ5UGJiLXpTVU1oY3lnSEQzb0luZU5lMFBZWjJqam5Ea2U0alUydHoyQUpOWEMtOHo4ZDNIWnVaU2M5WHo4cHdwMTQ2dXg1RnBNUzhJM1J3LS1KeUxSVmFWT24tRlkyV1RKUkltVXpIYmQ1UTFsRTdWODFqVUN1TWtPTE80WWxzZnZoakdHYl93?oc=5",
+      "fecha": "2026-12-03T17:46:02.000Z",
+      "temas": [
+        "acusacion",
+        "petro"
+      ],
+      "auto": true
+    },
+    {
+      "titulo": "Comisión de Acusación abre investigaciones contra Gustavo Petro: pacto de Valledupar y cartas de Leyva, entre los expedientes",
+      "medio": "Revista Semana",
+      "urlMedio": "https://www.semana.com",
+      "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYy1lNTVjWmRoN3l1VU9GSjIwcHN4X0kyd1l3cl9BU0xHQl9vR1hvSElNLTViZDhTOXlLdFpaR3RpZWtpY3ItLWlaSmEyZUNudDB4bDRjMGI3QXhpUGtkZjhQQnpxUFVhem1BWlpvaXBWazh2M3pZY3U4OXpoOVlGQ3g3MVRPZHhWY3g2OXNfUmE4Yk12OGlNcUstaE5wLXl1dHpOUV9HOUNPbTJCcEdhb0E3Mjhab3RYQXg3bHdhU0NmY0tGVXpEbXZkTV9vb1c1dzJJVmlQMFNCSV9aYXJFRFRON3hqNGxuRzlqWXRpQnVRbERqWV91MWR6LWlOWFdzTXfSAYcCQVVfeXFMTkdORllkeXVkQm9ENHdIaW54b3ZmR2dvWjN6TjF3MUZzLVEzOEQ0SzVUblVTU1ZPVVY2S1JKQzdQcjgwTy0wek9fbWhRMG53MHFfLTdnUmxqUVZTMEh5V21yQlFqY0FmOGx5eFhWaXZJTmRtRGk4QTJiSHBYbmV5UXJNUXh2Zk1wN0o5cllpUVFyRUdzbWFWSmhGRWpDU0djd09STkJjT1BJYkU2SFBRcTRjZ3dxaFlvX0RhWVVqdVotVTF5OU1NWkJKcFFZVXYwQnJjcDJUYklZN2NuSGg4dktLSFNTa3VNc1ZidDllWGhjcGJiMERSMmJ1YXg2YUc4OVhtSE9pRUE?oc=5",
+      "fecha": "2026-12-03T17:35:57.000Z",
+      "temas": [
+        "acusacion",
+        "petro"
+      ],
+      "auto": true
+    },
+    {
+      "titulo": "Gustavo Petro enfrentará dos nuevas investigaciones ante la Comisión de acusaciones: Pacto de Valledupar y denuncias de Álvaro Leyva",
+      "medio": "Infobae",
+      "urlMedio": "https://www.infobae.com",
+      "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQUVRxeGRiZ3JMbExMSnpxSWJNMERfZFg5SWJqeEZmOVp3dnhHa2lINmYybUJrNHN1S2NlYl8yZFdwUzN0M1VpVGx2a1huTjdUNkgzNnJTT0lOcjYwSnFxZnk2ajVFaDhZUzJKVVhQeHVEOHFsZF80N0N5YnMyaTZxeFA1TjRGU1VYMXRreEVGWlVpaG9fRGtVZm85Qk53MG1yd3FaVXFIdXFMNjFicXYtMGhYS0NTMHU1bXB3ZmRBZ0hCRjduSEtpRjJLUTBwZXhxYmNJTDFLNGVxaEloQV8wQm05aFRtYUYtSDc5UVVTcVdwUDFmeHZPLWJubkJ2Yk1LcXFEdFRmUdIBogJBVV95cUxPZ0YxOVVMbVZjeG94bWM5M0xoZGpJNWh0VnNpSjZQVEpUcGM0eURjUGJCemlqdGpZQXRhTmVBTFRUVEI1M3hHWDMtaENYX1UtNUswUy03Wk5qTEt6RUw4bkNDaHBOS0F0aEo2MjltdE5mOHk2SF8xZlZuOUl3c0dVS0pZQmJrOW5NanplUXJBbEpLNlB1SklTX0VNQUo0aFNkQkIyWC0xcjZEcnN6R0ZIbEV6a1otYXNkSlI3WUxfeko1NzNNTllsMGFEQVVybk5mSmFRX2F6U2o0SWFveU5CYzJXeXlQaE9aeUVxVmFhMmZzNHNOS0lETVpPQTJzaWwxVHVJX24tR01mN1pobDVuNmtnbUtXWVg0dEowRnNDNE1zQQ?oc=5",
+      "fecha": "2026-12-03T17:17:00.000Z",
+      "temas": [
+        "acusacion",
+        "petro"
+      ],
+      "auto": true
+    },
+    {
+      "titulo": "Comisión de Acusación abre investigación preliminar a Petro por “Pacto de Valledupar” | El Colombiano",
+      "medio": "El Colombiano",
+      "urlMedio": "https://www.elcolombiano.com",
+      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONjRoMlFlQXpscDdRbEFuOXBJdjA3UkRoZ2Fwa2VQZm5CR1dVRk9BYy1GaHJTSS1hQUZRMXNybkpiRmJRV3NEcU5BNUEwWjlCb3ZfZHhocnEycHJKMF9kMFZTNkJueEdFdEZNeTUxNXUzS3VBOVlWTzhDVGR3X3hMWGdIcEgwem0yT0hnNmdnWU1OY1p6MGpuVEFyTm5VZTFLVVc4U1NTVFNrN1FhTjZkMG8tQdIBuAFBVV95cUxPRkc2dFRCYkJFbV9tLXFCRnNBX3VCUjB5Vm44bFlDYVYtMlBqbWJuUTFKWm80NXduaXhPS2dKdnVKckZIVDNXZWhFd3dRdk1oV1BDeV9yeGNsaERtTUN3Sk9xMTd1MmgxS2wybVhRRzFwOVJKNm1mbXNIb29VVUpmNjVPQXZuYXd3RmQ2SUlQMUhIekVjNmVLLWQ5OGNGYWxSSjJWTGtxQ0hLSHJWRFVCNWN0ZHNTLWpL?oc=5",
+      "fecha": "2026-12-03T17:10:47.000Z",
+      "temas": [
+        "acusacion",
+        "petro"
+      ],
+      "auto": true
+    },
+    {
+      "titulo": "Comisión de Acusación abrió investigación preliminar a expresidente Petro por ‘Pacto Valledupar’",
+      "medio": "Caracol Radio",
+      "urlMedio": "https://caracol.com.co",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdzhCSkVHeE54Y24zY0xISTh1V1FFeHFiUzBobXJpUlNJbVZUZWVuVlhnMy1CY2hlZlE1X2VycURtczhaTnp5emVCWWQwOFptS0xINlctWXBfVjktV0JSbFVJYTdsY1lSU0RnZjQtb09MeEFsNnM5UkdNVksxUzNUM3Bjb2hZM2RjTlhNRXVBc2NodWNOTjBDTS1LSkZ0UVROMmFidGhKaDFyN3ZlZTZ2ZHhRMGtlZnJ5aEttVTlvZm5ub1RHLXl5atIB3AFBVV95cUxPVl9EUl9BbzdrYkVmdGVZMW1yWF9tUklVSlc2akhsQ1RKS0I1V1dZaTBEck5ZY18zOV9YTHdHMjhuU3NyLUlEVjM0WTNLWTRCYXpLdy03LXMyS0dNZXNKZE1jRE56b0tNNW9Gblh5NmNmb2RqSlhKeUZwb3ZTa2FtUFNfekxJMUVVNU9FMjBwRjJYV0YxX2hqQ3h5REZQZ1hINFlTLTBiOC1JckxEU3BETDhGSnJyR2JsLUplMENmVmlaZjg5THc0QmtHMEswYm5ON214QmF4Z2NRYzZH?oc=5",
+      "fecha": "2026-12-03T16:39:20.000Z",
+      "temas": [
+        "acusacion",
+        "petro"
+      ],
+      "auto": true
+    },
     {
       "titulo": "Enrique Vargas Lleras ratificó denuncia contra Petro por Pacto Valledupar: “circo de operaciones”",
       "medio": "hoy diario del magdalena",
@@ -2758,61 +2818,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOV3A2UURvbjFSN0hKaVRGTXFwcm0xaUZDRzc3MEhSM0FiOWdGYUREVkZ1Q1I2djNWRnVuSmNJejVrUDZLRWJUNkhDbURGMXZ4VG05aXFaYTJEbDdfNmtMaDZOWU15aWk2YTE3T3k4Q3FJNzVHXzR6MC11S1p5TkowV19objlBeVBlRkt2QVlPakNZd2lraE5oUXlyZ3Zhd3ZSMzctWFBzTzFqOTJqeHZNQ3hENzJXb0VyZ1V1TmstZml2S3pnV3ZwQzl0SmF3YU5oUUYtcF80ZDIyRklkeFhzcUpjbGF3Y1p1OHRpQzhCazJKNGVMdG1uSEVoSWxBdDFVR0hNQ2pCSzJNdVlTazFMNEVNZTBuYjJuSlJYTEhSamVnVXY5TUpReWpfYUJ3dXU3MlY5ddIBugJBVV95cUxNaXpkbnViVDdWbVB6a0U5WUN6d1RBaTBMallLenp2OUh0RlpLRnpzaXF5MmZNRG4yaXpTSDNLUjJOWnlyU242OVRydU1JeTdCTmc3aGNlbVBNb1h1S3QtOGZJak5UVG53TmRDMllCSHZfNWQ4NnFlUU9ib2Vvdk9aaTF0SGhpMDB2TkktbjFRWF9wREpFS1YzbmxPQ2tUT1lrN2pwTnRZNG9abXJIYmhIS1FBSnduU0YwYlJBc296aEEyY09zX2ZPQVhJS1VuSnltNEI5Zm1xdDh5c0NTOGpYck5oWmk4eTNJQ1BtQ3l1MmpMTTBUZnJwWmhQRVJDc2NUbk1TaVNmcm9FMXVsRXhhU0xDYUFCWkRJdVdQMklQRzBqNUJqdVJlZjNydG1VamJISFptTW1FQzNfUQ?oc=5",
       "fecha": "2026-10-19T20:37:47.000Z",
       "temas": [],
-      "auto": true
-    },
-    {
-      "titulo": "‘Pacto de Valledupar’: Gobierno Petro exigió a exparas declarar contra Uribe, De la Espriella y Vargas Lleras",
-      "medio": "Agencia de Periodismo Investigativo",
-      "urlMedio": "https://www.agenciapi.co",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVnhMUUtkY2NVYkJPdUNuVVltOU1OaW8wZkR1b2libjh6dTJCcnc0cFZBM0k3OEFHRjhTTVdFQXZhYjMyM29Ld3lIaEdJNERxU1piMmtWbElJaXNiNV9MaVN4MkpSVjVrNG5MLXBEdkVkaGVpR3lzcll3YS1nRTA4dWFrR05zc3pCZGhYMGRiSkF5cG5kYkFRNkM5Y1BOSXp6VERGN3lNSUxLc3VyQU1WckwxQ1Zxb3RjeUVZZS1EMmhDOUxQM3dDelprakEwbWNqenNtUHRrZ3pUZVlHUEE?oc=5",
-      "fecha": "2026-10-19T20:13:37.000Z",
-      "temas": [
-        "petro"
-      ],
-      "auto": true
-    },
-    {
-      "titulo": "Le responden en vivo a Petro tras resultar salpicado en el pacto de Valledupar: “Encajar las piezas”",
-      "medio": "Revista Semana",
-      "urlMedio": "https://www.semana.com",
-      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSmpvVUV4bXQ1SmFYSVJWb28xZTIwTVZTcVRONXQwTFRPSGZzQ3N5WHBhR3llcTltMFBZRl8tbTlqTEhKelZaN09Xa0VjcFI2RzBES0pFQ2ZKZ2dyNlZDVlJNcDdjVEhYdjE3NG1BUFRCbm9kMXpKTEJ2REdIM1drNlc1S2dlTzk4cUVJZlNNYlFmUF9KZU5reUNyV0hGRkVwTTB6QWxhWEdVN0dHN3U0SVBDdUtLcVFJTi1kd2xkR2dmX2JZUkRJYndSUXQtRnlnMXJLX1BMM0dmdktTTDVOYnVHeHBxekZZUnBkUFdrT0RlMFR4enBR0gH8AUFVX3lxTFBnSDE2VTFhblpqei1NYWJDbWdleEVIcnBqMFREWW9VYUNnYURkekEwaXdxcG04eUtHNHYzRm1tREw1MmZWR2lNSnJKeElfY1BMTG5mejJWRGZ1MlV6LVN6aGJhVGQzbkswVkV6akdoaGVYd2tFVldqd1Q4QUlxTFV5Q2pHWDhkbUF5SEhhakVQWDU1VVhpRlU2LU1pUUZXRUFHOFhSTWFFdmQ5ZXRWZk9mby1LTnd3NUpzRktJajhzMC00VzdMU0Z0cGE4SVZsVWJMSmpHSlJEX0I4aWZDT2dZc2ZHT1lZclMyU0pCWER3Mk8zenh5V2Q4V01Pcg?oc=5",
-      "fecha": "2026-10-19T18:51:36.000Z",
-      "temas": [
-        "petro"
-      ],
-      "auto": true
-    },
-    {
-      "titulo": "De la Espriella apuntó a Benedetti por 'Pacto de Valledupar': \"Ni perdón ni olvido para ese criminal\"",
-      "medio": "Pulzo",
-      "urlMedio": "https://www.pulzo.com",
-      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdDFkRG1nNlJEMVJkajJya3I2OVI5VnN2U0lTMkk2a0VaaG9WS3pVN2I0SVB5bktoc1NmSjk4Y1Q1ZE5BMjhnbTZwelUtT285STRCb3BQYkxxVVRmWjRxcG9VVEsxMFhqQnJtWHYybzJsZ0xlcDFQX0lnaUtmc1psVU9MSnUzS1JFVEF3ZzJXa3o2amlkUHM0eDM1U3k5b3JWR3l0eGRnQktCREZSdHJj0gG0AUFVX3lxTFAxRTFMbFA3bTd5amRWMzAyR0g1d0tLNnlIU3RiRHd2elFrUE5rbVpTZ09LTkVueHZrWDJ0RXRCUEM5V19xQnJhRTB5MzEyaGIwbUtlZ3lFSTljeW1SMmM2UjFETzN6R3c5aTJoQ0tEYUNOR1pUYVpncUJzTklnTXJDVHRQVXBva3RlWTJFODJCMFJYamZlSUR5RVUzSS01VjlJd1MxN3ZGTFRmbVppQllXQVBoXw?oc=5",
-      "fecha": "2026-10-19T18:33:36.000Z",
-      "temas": [
-        "benedetti"
-      ],
-      "auto": true
-    },
-    {
-      "titulo": "‘Pacto de Valledupar’: Gobierno Petro exigió a exparas declarar sobre Uribe, De la Espriella y Vargas Lleras",
-      "medio": "Agencia de Periodismo Investigativo",
-      "urlMedio": "https://www.agenciapi.co",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNFNKV1lMUnk2RktPTy1BYnhhZDNqTFBwSFRWRS13YlNDYV9TdUpPTS1rZ2FrVVdPMjhYbWluLXpKcndlYUdVVTV5dy1CNWpDWGNVZjhocGZpdjBQZkpqTkppd0dPVEk1bEhibEJPT1JQcmxqT3lpYTdVcWJ4M2dyVVhJa0hKdnpLTXV0ZUVTTHZJUnNyM01aZURnWUlLS3B5WmFoRExjYlZZUnRnMHNvQWlGUUhpa3NNOFdBZHRhcU5jOXp5V2dvRWxTSmc4QnpsZEx2UEdPbTkzR0My?oc=5",
-      "fecha": "2026-10-19T18:28:28.000Z",
-      "temas": [
-        "petro"
-      ],
-      "auto": true
-    },
-    {
-      "titulo": "“Si alguien utilizó un espacio de paz para fabricar acusaciones, que responda ante la justicia”: Petro se desmarca del ‘pacto de Valledupar’",
-      "medio": "ELHERALDO.CO",
-      "urlMedio": "https://www.elheraldo.co",
-      "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOd1lUX1hfWGlGUDh6ZzNjSnFKMFlyTkRmUlFhaTdTWDN1Z3RWNnpSZ2VfZDZObU1JZFhnLXYwZTgtNkh3ZUdxLU5BeVBYQUNKVFFQc2xqQlBlUHFCQzdfd3pDQTk5OEhXNzJiOVIyeDNERS1hNll0Uzh0UjgtMk9SQkh1Vi1lN3AwTnI0Q0xpLTdaRUV2OWJyNVpBR0g2TDV3ZGtOMmx6Y2U3NWk0N1c2X0J0cXY5akpOelVnTUJPSENlczZ4cHBFWjVEaFRxY3dqZUxRVUlBYzl4SG9Ma2NONzNteHlMR1Z1YzVIdFFGWWJCY3p6Ym1EODY5anJXMXRGbWVOeXBzcUhidW5O?oc=5",
-      "fecha": "2026-10-19T18:21:13.000Z",
-      "temas": [
-        "petro"
-      ],
       "auto": true
     }
   ]
