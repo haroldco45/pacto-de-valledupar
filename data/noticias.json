@@ -1,7 +1,19 @@
 {
-  "revisado": "2026-12-04T18:54:52.548Z",
-  "actualizado": "2026-12-04T18:54:52.548Z",
+  "revisado": "2026-12-05T01:41:34.612Z",
+  "actualizado": "2026-12-05T01:41:34.612Z",
   "noticias": [
+    {
+      "titulo": "La Cámara investigará a Petro por el Pacto de Valledupar y las denuncias de Leyva",
+      "medio": "Canal 1 En vivo",
+      "urlMedio": "https://canal1.com.co",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM3dTMVBWaWw4dy1wV1h6cjhhRXZJUW5saGhUMldxNTZuamZwREJkUjhkLXVka1NMMk1oXzNQUWczVmdxUEZhdm11YUF4d2JDNk4zY1lEQU1kYXdHbFF1YWt0T0pPM0RheEEwbjlNMExQWWp6OTVKS2xoMTNmcTk5TnhVOXlZTGM0UlBzb3IxWFBlVmNiQXk0bmVqQ29uYnMtSEVZZkh0VUNzdzNlb19EbC14QW9icktEa29QSzUwU1NpMGZX0gHEAUFVX3lxTE4zd1MxUFZpbDh3LXBXWHpyOGFFdklRbmxoaFQyV3E1Nm5qZnBEQmRSOGQtdWRrU0wyTWhfM1BRZzNWZ3FQRmF2bXVhQXh3YkM2TjNjWURBTWRhd0dsUXVha3RPSk8zRGF4QTBuOU0wTFBZano5NUpLbGgxM2ZxOTlOeFU5eVlMYzRSUHNvcjFYUGVWY2JBeTRuZWpDb25icy1IRVlmSHRVQ3N3M2VvX0RsLXhBb2JyS0Rrb1BLNTBTU2kwZlc?oc=5",
+      "fecha": "2026-12-04T22:06:49.000Z",
+      "temas": [
+        "acusacion",
+        "petro"
+      ],
+      "auto": true
+    },
     {
       "titulo": "Comisión de la Cámara abre nuevas investigaciones a Gustavo Petro por denuncias de Álvaro Leyva y el caso “Pacto de Valledupar”",
       "medio": "Pulzo",
@@ -2810,18 +2822,6 @@
         "angie"
       ],
       "auto": true
-    },
-    {
-      "titulo": "En agosto, Fiscalía compulsó copias contra Petro por “Pacto de Valledupar”",
-      "medio": "La Silla Vacía",
-      "urlMedio": "https://www.lasillavacia.com",
-      "enlace": "https://www.lasillavacia.com/en-vivo/en-agosto-fiscalia-compulso-copias-contra-petro-por-pacto-de-valledupar/",
-      "fecha": "2026-10-20T05:00:00.000Z",
-      "soloDia": true,
-      "temas": [
-        "fiscalia",
-        "petro"
-      ]
     }
   ]
 }
