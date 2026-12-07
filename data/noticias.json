@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-06T17:46:28.550Z",
-  "actualizado": "2026-12-06T17:46:28.550Z",
+  "revisado": "2026-12-07T00:04:19.089Z",
+  "actualizado": "2026-12-07T00:04:19.089Z",
   "noticias": [
     {
       "titulo": "La Cámara investigará a Petro por el Pacto de Valledupar y las denuncias de Leyva",
@@ -1572,6 +1572,17 @@
       "auto": true
     },
     {
+      "titulo": "Familia Vargas Lleras denunciará a Petro por ‘pacto de Valledupar’: piden a Estados Unidos que investigue",
+      "medio": "El Colombiano",
+      "urlMedio": "https://www.elcolombiano.com",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbFh5TDdXSTlUUV9maDJ2Y01YYUlQS1VtNlBGekRKX3VxdFBLclBMM3dScFBPV25xLXpoQzFoVGN0cU5QR3luVVBYVnU4MWR5NzdwbTVZX2w1Y1hKME8zcURLUTdXMVNCZEUtdnpnOWRHa1lzc3E3SEFJMm5vSGJ5SHI0cUtIdVhZc1Rnbml1YklLU2dyc0xrMU9GZ0sxeEx6bThLMEp1SGZOaXA0MU1RS2lfMlJZTVB3S2ZSS01WejBGRHBfaVY4RQ?oc=5",
+      "fecha": "2026-10-21T07:00:00.000Z",
+      "temas": [
+        "petro"
+      ],
+      "auto": true
+    },
+    {
       "titulo": "Petro mueve sus fichas y sacude el caso de Angie Rodríguez",
       "medio": "El Nuevo Dia (Colombia)",
       "urlMedio": "https://www.elnuevodia.com.co",
@@ -2807,18 +2818,6 @@
       "temas": [
         "fiscalia",
         "petro"
-      ],
-      "auto": true
-    },
-    {
-      "titulo": "Petro publicó el comunicado de la reunión con paramilitares tras las declaraciones de Mancuso",
-      "medio": "El Nuevo Dia (Colombia)",
-      "urlMedio": "https://www.elnuevodia.com.co",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSnVHblItNUhrV1R1X2c4M3o1a1dWOW5GbFowbEpMR1FFRWQtbEY5MGg2Rk5FTTczZjgzMDhQMEVabTI0UVJwbTlMRzRkMlFjYUkxQ3VRbWwtcG1sdjV4OUN4RVZVd0Z0aC1ZRF9OYmZKQnVmV2FRdy1pWHF3ZTZHTDNHdmdxZUZCTFNqVHp4b2hzM3dzM1U1S3pILVB5Q1VxcXVYaHN3bkFZNVBXZUZHcDRfZERDOXNNaWxkYWV2eTIzUQ?oc=5",
-      "fecha": "2026-10-20T07:00:00.000Z",
-      "temas": [
-        "petro",
-        "mancuso"
       ],
       "auto": true
     }
