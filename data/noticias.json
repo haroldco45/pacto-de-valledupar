@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-08T19:43:11.583Z",
-  "actualizado": "2026-12-08T19:43:11.583Z",
+  "revisado": "2026-12-09T04:41:01.634Z",
+  "actualizado": "2026-12-09T04:41:01.634Z",
   "noticias": [
     {
       "titulo": "Pacto de Valledupar, Fedegán, Café y Política",
@@ -2697,6 +2697,19 @@
       "auto": true
     },
     {
+      "titulo": "Procuraduría abre investigación disciplinaria contra Benedetti y Angie Rodríguez por denuncia sobre presunto plan con exparamilitares",
+      "medio": "ELHERALDO.CO",
+      "urlMedio": "https://www.elheraldo.co",
+      "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZnM0UmZVVnRiRXhBbmNKeVlfQ0VNV1ZjSjYzY0hCaldqWGoxUFVfR3NWUGkyeVVLcmt5SV82d0k1b1ZHa0l5enFxR19May0zUHhPSHZXOHNKNl9UV1BRWVg3UHRzZ0VrS3VQTnhnUUdpRFNEMlpZZHBOQTJjY1ZPWk96LUVwZ3VkTXNqY19tcGJKaG41Zng1NXVhckkxY3Y2NndTU3lNa19YMTQyYmJZYk9JUFl5cXVZUGdGSlpHN0NjQTdWcGlVdktxOVgwcTJJSHVBbG5ZZzZJLU1kdlc0UGpoc21PNGFaUVk4cUNQMmpGek5iTnZSUU82MjFjRTRVY3htSWNRU0dUWGs?oc=5",
+      "fecha": "2026-10-20T07:00:00.000Z",
+      "temas": [
+        "procuraduria",
+        "benedetti",
+        "angie"
+      ],
+      "auto": true
+    },
+    {
       "titulo": "En agosto, Fiscalía compulsó copias contra Petro por “Pacto de Valledupar”",
       "medio": "La Silla Vacía",
       "urlMedio": "https://www.lasillavacia.com",
@@ -2807,15 +2820,6 @@
       "temas": [
         "petro"
       ],
-      "auto": true
-    },
-    {
-      "titulo": "Revelan documento del presunto \"Pacto de Valledupar\"; estos son los beneficios que se habrían planteado para exparamilitares",
-      "medio": "El Pilón",
-      "urlMedio": "https://elpilon.com.co",
-      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTFktTEhoYUJVYnhiQWJKU3hkVm1YZTZKUG5mOUZIcE9QMjRXdnpueXM0SjNOdHpKcllteUItOTJwZVAxTXRJY3lJbTcwNXNKRE54QndINU1QdTN2S0FKYmJiRmozOTA2NTZCX1ZNQnBQZVlCVWNJYnJ2Wm1LV3hNY2xEUjM5SEtUUGliQk1Kbzk1TEVhdnJxbUdKZE1jaHlaTjVCbzMzWXE5dGZYM0M2RmRSSGlZY0dONTBnX043UnhZUTFJVHgzWG44Y2VNYlZnS1hF?oc=5",
-      "fecha": "2026-10-20T07:00:00.000Z",
-      "temas": [],
       "auto": true
     }
   ]
