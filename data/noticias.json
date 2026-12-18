@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-18T19:39:33.355Z",
-  "actualizado": "2026-12-18T19:39:33.355Z",
+  "revisado": "2026-12-18T23:32:29.423Z",
+  "actualizado": "2026-12-18T23:32:29.423Z",
   "noticias": [
     {
       "titulo": "Pacto de Valledupar, Fedegán, Café y Política",
@@ -119,6 +119,18 @@
       "urlMedio": "https://www.elpais.com.co",
       "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZWY2QlFYc2ZsQVJvZ1ZVazVPd0hwZG9POU00b2JDYWljbWpyOTMtNWZuSVNsQVJScUtIeWF1anozNGJpT08wZUh0Q0JxanN6RTItM1o0N1BERWd1SUpmbWhmUTBvcXZPNmZ5MWdzRXRnU1EwdW5QbF9odHJEM2xWMUhxOEJQVUZXZF9JUnlaOUpuX1lzZzNaSE8tVzFkZ25wQ3FxTTRTTnJGdWJfN3c0bG5VOXoydmpzTF9USnM0UEhWbGc1azhBdnUybE1zSms2eFNFS2Z4R2ZjXzQ1LTBRMtIB5gFBVV95cUxNdERTWC1JbnJ6RFYwdzRyM1VERTAybTNwTVlxR3FLYUgtU2ZWRzMydjVRWTBDRmVaLXlkUHUtNi0zaC1Ma1VVWkVwM0o5SFFhVk9WVnF5OWEtVmdPOE8taUhNZy1XeG54VGxrcUJjZTZDTW9ucWhoWTRGSU1aenJQOTd6a2dibEN1VVRLYXN0czZKWG5peDBvOHp3NEhEYnFicS1CX2ppaGRFMDZQNWFoYUFWbkpSWDd4ZTR1SFVYNUNPajJjZFpMdDhBUWM4ZjY2N1JpODBQQ3ZsVWdKeUNuaGM5b3BnZw?oc=5",
       "fecha": "2026-12-03T20:15:50.000Z",
+      "temas": [
+        "acusacion",
+        "petro"
+      ],
+      "auto": true
+    },
+    {
+      "titulo": "Petro, bajo la lupa de la Cámara por el Pacto de Valledupar y las cartas de Leyva",
+      "medio": "Minuto30",
+      "urlMedio": "https://www.minuto30.com",
+      "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MdDFTSjVLd0k0TDhaemw3VDJndmlneGdzLVVIcDJOeUpVbVhQNlpVSTBzV2RGY3gwUHlVYmtUcm1XeEFRcS1MVS1HUEZPdlMwOEdUX3o2UTNWOFhEN0hxVF9SdWtFcmMzY2xn?oc=5",
+      "fecha": "2026-12-03T20:06:14.000Z",
       "temas": [
         "acusacion",
         "petro"
@@ -2808,15 +2820,6 @@
       "medio": "Alternativa Caribe",
       "urlMedio": "https://alternativacaribe.info",
       "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPS09PcW9UdFZXWHpSV3U4WlBRZ1g3dTJXWkRVWGsxSDlSbmlxMnhUclZaVlJzWEZsS3hxdTJkX25nbFppY0Jaa0lVdDBqRktaRzN2LXRxRm9oalFnNFJVY3BaeHJmcWFQdkhsZ1hNXzhweFNKeTBBVE5TLXJ0NjU3MXcwVjNTYjZHZlVDVjc1TkRUN1gzc3pDRnZnS3FXeDRtY2xJb3l4djVUMlZobnNPQzRGQmlkYjlnMWVYY3hwM2E3bDdvbEhGV3NZNmNqMUVrcmpGQUxaeUhZYmJ1c091bmhXaS16Q3RGN0JPelNBcWt4WmMtMGJuMWt5OXliT1VPMmQwSmRheDN2bGhpSFVxNFNlQ1JZUQ?oc=5",
-      "fecha": "2026-10-20T07:00:00.000Z",
-      "temas": [],
-      "auto": true
-    },
-    {
-      "titulo": "Gobierno y exjefes paramilitares sostuvieron reuniones en Valledupar con propuestas de beneficios y colonias agrícolas",
-      "medio": "Pulzo",
-      "urlMedio": "https://www.pulzo.com",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObUR5bzRCWGVLSWFUeXBTc21yT3k3TmN6Sm04V2VYYllhM19tdi1pdkJlMWV3SGhDM2RsdGQ3RVFlS0otaUdJVGU5dmM1d2liZExaaEZNaXZMLWZiMmpEb3ExQWlUa3dlZ0c2WHA1MXVndVllYnpqdVIwbkpSTkFHcUFSU3VCOVljWk1kV0doZjlOcXA1Z2Y2d3Q3ZTFHa1N4ekZMWngyNUZRQ1luZ2VOaUZRZGtmUmRrY1dnbC1aUWJUZm9yTDZkTDdBS3NaX2Rl0gHWAUFVX3lxTE9lUDBUWjhkX181RXdfNzR4RjM4UE45QWhxMEtWZElEZXJNbHNsZndicGV2SXoxMHFGMmg3OGxRLVJWUk5ZUF9zaG4ybU5iaW5YX3dHWTlha1pKV2lRQ3Z3N0psZ0lVWU1EdG0wVUlWeWl0eWZDdmJlVUNoLVJwemJwSm5pM3NGTGp4RlJQWTMwYV9sLTJrWUxCbWY3ZVZBZy12RWtrRFUtWkZ3dDdpRUVhYV9SR2h4ZjJ4Y1JFSGE2c0VwbjBGeEVmUXIxTk5lZ3RNUjYxeEE?oc=5",
       "fecha": "2026-10-20T07:00:00.000Z",
       "temas": [],
       "auto": true
