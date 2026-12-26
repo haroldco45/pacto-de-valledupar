@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-26T15:37:51.835Z",
-  "actualizado": "2026-12-26T15:37:51.835Z",
+  "revisado": "2026-12-26T20:02:42.929Z",
+  "actualizado": "2026-12-26T20:02:42.929Z",
   "noticias": [
     {
       "titulo": "Pacto de Valledupar, Fedegán, Café y Política",
@@ -1593,6 +1593,19 @@
       "auto": true
     },
     {
+      "titulo": "Fiscalía compulsó copias para que la Comisión de Acusación investigue a Gustavo Petro por el ‘Pacto de Valledupar’",
+      "medio": "CAMBIO Colombia",
+      "urlMedio": "https://cambiocolombia.com",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLUFFNWgzbmRQRlBtUEgzejV5WHlvQjBXNGZjZ2hSTjNXZTctTmo2c1VGWWg0X3plRUNxeWFpbEFJS2EzZ3pDWE1FaXR4UDBZUm5rMHV0ZkJOcEF3NlVJWG5LSGFSZ3VPd2trNld4eHJqekZ3N3hqUmNnOWZjYlVJVGYybzlPMUF0Q1FKLTI4a3h6WEl5YUpMZGluR3BLYmFqeC1LX3JSNS1MRFlYTWtGb2FGRHVDbTNWQV9fYTZTVElYTGdMRGQ1amJkekVjTkZ1R1BJNFZhbThydnVoV0dpUjNvMjJpdw?oc=5",
+      "fecha": "2026-10-21T07:00:00.000Z",
+      "temas": [
+        "fiscalia",
+        "acusacion",
+        "petro"
+      ],
+      "auto": true
+    },
+    {
       "titulo": "Chat enviado a Mancuso salpica a asesor del Gobierno Petro: quería que hablara en contra de De la Espriella | El Colombiano",
       "medio": "El Colombiano",
       "urlMedio": "https://www.elcolombiano.com",
@@ -2813,15 +2826,6 @@
         "fiscalia",
         "petro"
       ],
-      "auto": true
-    },
-    {
-      "titulo": "Clemencia Vargas exige investigar el Pacto de Valledupar, pide esclarecer presuntas maniobras contra su padre y la intervención de Estados Unidos – ALTERNATIVACARIBE",
-      "medio": "Alternativa Caribe",
-      "urlMedio": "https://alternativacaribe.info",
-      "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPS09PcW9UdFZXWHpSV3U4WlBRZ1g3dTJXWkRVWGsxSDlSbmlxMnhUclZaVlJzWEZsS3hxdTJkX25nbFppY0Jaa0lVdDBqRktaRzN2LXRxRm9oalFnNFJVY3BaeHJmcWFQdkhsZ1hNXzhweFNKeTBBVE5TLXJ0NjU3MXcwVjNTYjZHZlVDVjc1TkRUN1gzc3pDRnZnS3FXeDRtY2xJb3l4djVUMlZobnNPQzRGQmlkYjlnMWVYY3hwM2E3bDdvbEhGV3NZNmNqMUVrcmpGQUxaeUhZYmJ1c091bmhXaS16Q3RGN0JPelNBcWt4WmMtMGJuMWt5OXliT1VPMmQwSmRheDN2bGhpSFVxNFNlQ1JZUQ?oc=5",
-      "fecha": "2026-10-20T07:00:00.000Z",
-      "temas": [],
       "auto": true
     }
   ]
