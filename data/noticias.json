@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-28T08:48:04.013Z",
-  "actualizado": "2026-12-28T08:48:04.013Z",
+  "revisado": "2026-12-28T19:56:52.325Z",
+  "actualizado": "2026-12-28T19:56:52.325Z",
   "noticias": [
     {
       "titulo": "Pacto de Valledupar, Fedegán, Café y Política",
@@ -2747,6 +2747,19 @@
       "auto": true
     },
     {
+      "titulo": "Procuraduría investiga a Benedetti y Angie Rodríguez por el caso del ‘Pacto de Valledupar’",
+      "medio": "RTA Noticias",
+      "urlMedio": "https://www.rtanoticias.com",
+      "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82b1kxZVUydGs3dWRvVDF3NXdOQ3NQb2xnMWEtOUtUdWZQV3pQVU5Rc181dEhWMmpldjFPaFlVSnhJYjQwaGI4WVFKZXZ2b2c2ZzhHdDBiTnVKZWpYOVRWUVpoTi13QlRUYzZjRHVIeWM?oc=5",
+      "fecha": "2026-10-20T07:00:00.000Z",
+      "temas": [
+        "procuraduria",
+        "benedetti",
+        "angie"
+      ],
+      "auto": true
+    },
+    {
       "titulo": "Los compromisos entre el Gobierno Petro y los exparas en el ‘Pacto de Valledupar’",
       "medio": "Zona Cero",
       "urlMedio": "http://zonacero.com",
@@ -2813,18 +2826,6 @@
         "procuraduria",
         "benedetti",
         "angie"
-      ],
-      "auto": true
-    },
-    {
-      "titulo": "En agosto, Fiscalía compulsó copias contra Petro por “Pacto de Valledupar”",
-      "medio": "La Silla Vacía",
-      "urlMedio": "https://www.lasillavacia.com",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSDZpeTdTQjhEODJBTExzOFZGejlkNlVDV3kwR1ZPTjNBVjJBSXNnQVRCR1h1WkFmYk9FMVRXUTZfWnRFYTk1aF9nY0ZtTUlvWG9KWFIzMEl0elRCN1JCZDJvbzJXbkFJcEpyOXRFbHpSZkNUbUUyU0x3Z1Rnb3l3aFlpY0NmcVdKVkd2S2ZCWTR1TG11VElJSlQ0aFhJWTVPQTdyYTRpb3dnejUtbWc?oc=5",
-      "fecha": "2026-10-20T07:00:00.000Z",
-      "temas": [
-        "fiscalia",
-        "petro"
       ],
       "auto": true
     }
